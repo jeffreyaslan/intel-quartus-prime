@@ -123,3 +123,4 @@ Launch the ModelSim or Questa simulator from **Tools > Run Simulation Tool > RTL
 Intel, Quartus, Cyclone, Arria, and Stratix are trademarks of Intel Corporation. Windows is a trademark of Microsoft Corporation. Feature names, device support, and file formats referenced here belong to their respective owners and may change between releases.
 
 <!-- m:af279deaf2 -->
+
